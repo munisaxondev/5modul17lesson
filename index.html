@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="./main.js"></script>
+    
+</head>
+
+<body>
+    <div class="container mx-auto px-0 max-w-[1440px]">
+        <div
+            class="newone max-w-[400px] flex items-center justify-around flex-col m-0 shadow-[0_0_30px_0_#2723431F] hover:shadow-[0_0_40px_0_#2723432F] transition-shadow duration-300 mx-auto bg-[#FFFFFF] mt-50">
+            <h4 class="font-[Inter] text-[32px] font-semibold text-[#272343] mx-auto text-center">Sign In</h4>
+
+            <div class="keeper mx-auto text-center items-center grid justify-center">
+                <div class="input w-[380px] bg-[#F0F2F3] rounded-md py-2 border-[1px] border-[#E1E3E5] "><input
+                        id="inp1" class="mr-90" type="email" required placeholder="Your email"></div>
+                <div
+                    class="input w-[380px] flex items-center justify-around bg-[#F0F2F3] rounded-md py-2 border-[1px] gap-74 border-[#E1E3E5] mt-2 text-left">
+                    <input id="inp2" class="text-left" type="password" required placeholder="Your Password"> <img
+                        src="./Group (3).png" alt="">
+                </div>
+            </div>
+            <div class="textside items-left justify-start max-w-[380px] gap-60  mt-2 mb-2 mr-60">
+                <div class="saver flex justify-center items-center gap-2"> <input type="checkbox">
+                    <p id="pp" class="font-[Inter] text-[#9A9CAA]  text-[16px] font-normal ">Show Password</p>
+                </div>
+            </div>
+            <button id="btn1"
+                class="bg-[#029FAE] text-white w-[360px] py-2 rounded-md  flex items-center justify-center ">
+                Sign in
+            </button>
+            <p class="text-center mt-2">Forgot<span class="text-[#007580]"> Username</span>/<span
+                    class="text-[#007580]"> Password </span>? </p>
+            <p class="text-center mt-2">Don't have an account?<span class="text-[#007580]"> Sign up</span> </p>
+
+        </div>
+    </div>
+</body>
+
+</html>
